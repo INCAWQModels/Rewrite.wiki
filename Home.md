@@ -1,16 +1,18 @@
 # Goals
-There are a number of goals for the rewrite. Most of them are inspired by earlier work with PERSIST and INCA as well as work done by NIVA on the MOBIUS framework. The plan is to rewrite INCA/PERSiST in Python for the reasons described below.
+There are a number of goals for the rewrite. Most of them are inspired by earlier work with PERSIST and INCA as well as work done by NIVA on the MOBIUS framework. The new version of the model should be useful both as a teaching and research tool running interactively or programmatically. 
+The plan is to rewrite INCA/PERSiST in Python for the reasons listed below.
 ## Code Issues
 ### Open source
 The code will be open source right from the beginning.
 ### Cross platform
-The code will run on Windows, Linux and Mac platforms without modification
+The goal is to ensure that code will run on Windows, Linux and Mac platforms without modification
 ### Portable
 As much as possible, the code will only use the Python standard libraries. For example, the user interface will be written in TKInter The only exception foreseen to this criteria is the need for a graphics library for displaying time series in the interactive version of the model
 ## Design Issues
 ### Modular
 The UI code, model execution code and code to store or retrieve information will all be separate. This was one of the goals of the web-based INCA prototypes and supports the use of the model in interactive or batch mode.
-
+### Parallel
+The semi-distributed INCA landscape representation lends itself well to so-called "embarrassingly parallel" solutions. All land cover types within a subcatchment can be solved in parallel and then summed to generate fluxes to the reach. 
 
 
 
