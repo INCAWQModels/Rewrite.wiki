@@ -1,5 +1,5 @@
 # Goals
-There are a number of goals for the rewrite. Most of them are inspired by earlier work with PERSIST and INCA as well as work done by NIVA on the MOBIUS framework. The new version of the model should be useful both as a teaching and research tool running interactively or programmatically. 
+There are a number of goals for the rewrite. These can be divided into code and design issues. Most of them are inspired by earlier work with PERSIST and INCA as well as work done by NIVA on the MOBIUS framework. The new version of the model should be useful both as a teaching and research tool running interactively or programmatically. 
 The plan is to rewrite INCA/PERSiST in Python for the reasons listed below.
 ## Code Issues
 ### Open source
