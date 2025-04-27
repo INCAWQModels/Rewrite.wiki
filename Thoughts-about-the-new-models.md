@@ -6,6 +6,8 @@ Generate a new parameter set from JSON catchment description file
 Code to load a JSON format file into a Python dictionary object
 ## Save parameter set
 Code to write out a Python dictionary to a JSON file
-# Test Files
-## .csv files
-## .json files
+# Data Storage
+## Text Files
+### .csv files
+### .json files
+## Database Storage
