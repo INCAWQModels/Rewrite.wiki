@@ -26,9 +26,9 @@ The rewrite will keep the current INCA design where a user can interact with the
 ### More structured data and better metadata tracking
 The rewrite will store all inputs and outputs as either JSON or CSV format text files. Parameter sets will be stored as nested JSON dictionaries, increasing their degree of readability. All input and output time series data will be stored in one CSV and JSON format file. All time series CSV files will have a datetime field in the first column, a location identifier in the second column and one or more data columns. The associated JSON file will store metadata about the time series data including provenance, creation date, etc.
 ### More PERSiST-like 
-The main change in approach is make make the new INCA more like PERSiST. This will lead to three main differences between the current generation of INCA modes and where the rewrite is going. 
+The main change in approach is make make the new INCA more like PERSiST. This will lead to three main differences between the current generation of INCA models and where the rewrite is going. 
 #### No longer necessary to calculate HER and SMD externally
-One feature of the rewrite is that it will no longer be necessary to provide external time series of HER and SMD. These can be calculated in the model. This exists in a prototype version of INCA-N. It is still possible to give the model external SMD and HER inputs, but it is not necessary. 
+One feature of the rewrite is that it will no longer be necessary to provide external time series of hydrologically effective rainfall (HER) and soil moisture deficits (SMD). These can be calculated in the model. This exists in a prototype version of INCA-N. It is still possible to give the model external SMD and HER inputs, but it is not necessary. 
 #### Wider range of land cover representations
 In the rewrite, a wider range of land cover representations will be possible as boxes could be assembled in an arbitrary manner. There are some unanswered design questions as to whether a box applies to a land cover type (e.g., the direct and soilwater boxes in INCA-N) or to a subcatchment (e.g., the groundwater box in INCA-N) but this should be relatively straight forward.
 #### No more ODEs
