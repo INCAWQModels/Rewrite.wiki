@@ -15,4 +15,5 @@ All tabular data will be stored as arrays and all structured data will be stored
 #### Metadata
 #### Parameter schema
 #### Parameter set
+#### Catchment description
 ## Database Storage
