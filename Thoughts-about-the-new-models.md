@@ -5,9 +5,14 @@ Generate a new parameter set from JSON catchment description file
 ## Retrieve a parameter set
 Code to load a JSON format file into a Python dictionary object
 ## Save parameter set
-Code to write out a Python dictionary to a JSON file
-# Data Storage
+Code to write out a Python dictionary to a JSON parameter file
+# Data Management
+## In Memory
+All tabular data will be stored as arrays and all structured data will be stored as dictionary objects
 ## Text Files
 ### .csv files
 ### .json files
+#### Metadata
+#### Parameter schema
+#### Parameter set
 ## Database Storage
