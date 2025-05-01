@@ -1,8 +1,9 @@
 # Parameter Sets
 The vision for the new version of INCA is that parameter sets will be stored as JSON files. At a minimum, a parameter set consists of a catchment description and a set of parameter values needed for routing water.
 ## Create new parameter set
-Generate a new parameter set from a catchment description and a JSON parameter set precursor.
+Generate a new parameter set from a catchment description and a JSON parameter set precursor. The catchment descriptor can be either an in memory dictionary or 
 ## Edit existing parameter set
+A tkinter based UI will be available for interactive editing of a parameter set.
 ## Retrieve a parameter set
 Code to load a JSON format file into a Python dictionary object
 ## Save parameter set
