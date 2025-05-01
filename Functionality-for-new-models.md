@@ -1,11 +1,11 @@
 # Parameter Sets
 The vision for the new version of INCA is that parameter sets will be stored as JSON files. At a minimum, a parameter set consists of a catchment description and a set of parameter values needed for routing water.
 ## Create new parameter set
-Generate a new parameter set from a catchment description and a JSON parameter set precursor. The catchment descriptor can be either an in memory dictionary or a [JSON file](https://github.com/INCAWQModels/Rewrite/blob/main/schemas/demoCatchmentStructure.json). The parameter set precursor is derived from a JSON schema but needs to be rewritten to take account of the number of catchment elements documented in the catchment structure
-## Edit existing parameter set.
+Generate a new parameter set from a catchment description and a JSON parameter set precursor. The catchment descriptor can be either an in memory dictionary or a [JSON file](https://github.com/INCAWQModels/Rewrite/blob/main/schemas/demoCatchmentStructure.json). The parameter set precursor is derived from a JSON schema but needs to be rewritten to take account of the number of catchment elements documented in the catchment structure. An example precursor file is available [here](https://github.com/INCAWQModels/Rewrite/blob/main/schemas/demoParameterSetPrecursor.json).
 
 The code to generate a new parameter set is available [here](https://github.com/INCAWQModels/Rewrite/blob/main/code/parameter_generator.py)
-A tkinter based UI will be available for interactive editing of a parameter set.
+## Edit existing parameter set.
+A tkinter based UI will be available for interactive editing of a parameter set. The UI will be generated at run time based on a JSON parameter file.
 ## Retrieve a parameter set
 Code to load a JSON format file into a Python dictionary object
 ## Save parameter set
