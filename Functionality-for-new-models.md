@@ -1,5 +1,5 @@
 # Parameter Sets
-The vision for the new version of INCA is that parameter sets will be stored as JSON files. A parameter set consists of a catchment description and a set of parameter values needed for routing water.
+The vision for the new version of INCA is that parameter sets will be stored as JSON files. At a minimum, a parameter set consists of a catchment description and a set of parameter values needed for routing water.
 ## Create new parameter set
 Generate a new parameter set from a catchment description and a JSON parameter set precursor.
 ## Edit existing parameter set
@@ -21,4 +21,6 @@ CSV files will be [RFC 4180](https://www.ietf.org/rfc/rfc4180.txt) compliant. Fi
 Parameter schemas will be JSON files that can be made compliant with the [JSON Schema](https://json-schema.org/)
 #### Parameter set
 #### Catchment description
+A catchment description includes a series of objects to store names and abbreviations for buckets, land cover types, sub-catchments and reaches.
 ## Database Storage
+The data stored as text files could also be stored in a database but the implementation details are outside the scope of the current project. The sqlite interface included in the Python standard could be used if data are stored using a relational model but the nested nature of the parameter set structure lends itself more readily to a NoSQL solution. 
